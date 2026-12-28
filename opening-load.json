@@ -1,0 +1,507 @@
+[
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": false,
+    "timed": 0,
+    "served": 144,
+    "missed": 4,
+    "net": 786.83,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 0,
+    "metres": 242.15
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": false,
+    "timed": -1,
+    "served": 140,
+    "missed": 0,
+    "net": 765.1,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      421
+    ],
+    "rejected": 26,
+    "metres": 225.65
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": false,
+    "timed": -2,
+    "served": 140,
+    "missed": 0,
+    "net": 765.1,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      421
+    ],
+    "rejected": 21,
+    "metres": 225.65
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": false,
+    "timed": -3,
+    "served": 141,
+    "missed": 3,
+    "net": 771.1,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      435
+    ],
+    "rejected": 9,
+    "metres": 244.35
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": true,
+    "timed": 0,
+    "served": 148,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      476,
+      476
+    ],
+    "rejected": 0,
+    "metres": 273.65
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": true,
+    "timed": -1,
+    "served": 148,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      476,
+      476
+    ],
+    "rejected": 0,
+    "metres": 273.65
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": true,
+    "timed": -2,
+    "served": 148,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      476,
+      476
+    ],
+    "rejected": 0,
+    "metres": 273.65
+  },
+  {
+    "history": 0,
+    "dry": 0,
+    "stagger": true,
+    "timed": -3,
+    "served": 148,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      476,
+      476
+    ],
+    "rejected": 0,
+    "metres": 273.65
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": false,
+    "timed": 0,
+    "served": 144,
+    "missed": 4,
+    "net": 781.83,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 0,
+    "metres": 242.15
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": false,
+    "timed": -1,
+    "served": 140,
+    "missed": 0,
+    "net": 765.1,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 26,
+    "metres": 232.05
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": false,
+    "timed": -2,
+    "served": 140,
+    "missed": 0,
+    "net": 765.1,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 21,
+    "metres": 232.05
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": false,
+    "timed": -3,
+    "served": 144,
+    "missed": 0,
+    "net": 799.22,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 9,
+    "metres": 233.35
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": true,
+    "timed": 0,
+    "served": 148,
+    "missed": 0,
+    "net": 818.74,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 0,
+    "metres": 263.95
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": true,
+    "timed": -1,
+    "served": 148,
+    "missed": 0,
+    "net": 818.74,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 0,
+    "metres": 263.95
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": true,
+    "timed": -2,
+    "served": 148,
+    "missed": 0,
+    "net": 818.74,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 0,
+    "metres": 263.95
+  },
+  {
+    "history": 0,
+    "dry": 1,
+    "stagger": true,
+    "timed": -3,
+    "served": 148,
+    "missed": 0,
+    "net": 818.74,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      50
+    ],
+    "rejected": 0,
+    "metres": 263.95
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": false,
+    "timed": 0,
+    "served": 149,
+    "missed": 13,
+    "net": 818.96,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 0,
+    "metres": 284.65
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": false,
+    "timed": -1,
+    "served": 148,
+    "missed": 0,
+    "net": 797.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 29,
+    "metres": 258.35
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": false,
+    "timed": -2,
+    "served": 150,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 28,
+    "metres": 257.65
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": false,
+    "timed": -3,
+    "served": 153,
+    "missed": 2,
+    "net": 827.63,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 7,
+    "metres": 277.15
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": true,
+    "timed": 0,
+    "served": 162,
+    "missed": 0,
+    "net": 893.51,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      493
+    ],
+    "rejected": 0,
+    "metres": 314.55
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": true,
+    "timed": -1,
+    "served": 162,
+    "missed": 0,
+    "net": 893.51,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      493
+    ],
+    "rejected": 0,
+    "metres": 314.55
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": true,
+    "timed": -2,
+    "served": 162,
+    "missed": 0,
+    "net": 893.51,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      493
+    ],
+    "rejected": 0,
+    "metres": 314.55
+  },
+  {
+    "history": 1,
+    "dry": 0,
+    "stagger": true,
+    "timed": -3,
+    "served": 162,
+    "missed": 0,
+    "net": 893.51,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      493
+    ],
+    "rejected": 0,
+    "metres": 314.55
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": false,
+    "timed": 0,
+    "served": 149,
+    "missed": 13,
+    "net": 813.96,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      319,
+      319
+    ],
+    "rejected": 0,
+    "metres": 284.45
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": false,
+    "timed": -1,
+    "served": 148,
+    "missed": 0,
+    "net": 797.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 29,
+    "metres": 258.35
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": false,
+    "timed": -2,
+    "served": 150,
+    "missed": 0,
+    "net": 816.36,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 28,
+    "metres": 257.65
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": false,
+    "timed": -3,
+    "served": 153,
+    "missed": 2,
+    "net": 827.63,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [],
+    "rejected": 7,
+    "metres": 277.15
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": true,
+    "timed": 0,
+    "served": 162,
+    "missed": 0,
+    "net": 891.35,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      320,
+      320
+    ],
+    "rejected": 0,
+    "metres": 319.15
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": true,
+    "timed": -1,
+    "served": 162,
+    "missed": 0,
+    "net": 891.35,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      320,
+      320
+    ],
+    "rejected": 0,
+    "metres": 319.15
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": true,
+    "timed": -2,
+    "served": 162,
+    "missed": 0,
+    "net": 891.35,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      320,
+      320
+    ],
+    "rejected": 0,
+    "metres": 319.15
+  },
+  {
+    "history": 1,
+    "dry": 1,
+    "stagger": true,
+    "timed": -3,
+    "served": 162,
+    "missed": 0,
+    "net": 891.35,
+    "errors": 0,
+    "remaining": 0,
+    "orders": [
+      320,
+      320
+    ],
+    "rejected": 0,
+    "metres": 319.15
+  }
+]

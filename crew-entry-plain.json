@@ -1,0 +1,16 @@
+[
+  {
+    "name": "day36",
+    "plain": 163230,
+    "packed": 21201,
+    "browser": {
+      "joins": 1,
+      "advertised": 163244,
+      "disabledAtBase": true,
+      "compressed": false,
+      "days": 30,
+      "caughtUp": 27.619740815999876,
+      "elapsed": 28346
+    }
+  }
+]

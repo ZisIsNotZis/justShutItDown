@@ -1,0 +1,9 @@
+{"strategy":"接龙","reach":0,"served":9,"seconds":210.91,"metres":172,"actions":147,"pots":3,"tail":0,"sold":9500,"discardedAndLeft":1000}
+{"strategy":"留尾","reach":0,"served":9,"seconds":194.95,"metres":147.52,"actions":142,"pots":2,"tail":100,"sold":9500,"discardedAndLeft":0}
+{"strategy":"按款","reach":0,"served":9,"seconds":185.56,"metres":159.16,"actions":141,"pots":2,"tail":0,"sold":9500,"discardedAndLeft":0}
+{"strategy":"接龙","reach":0.2,"served":9,"seconds":205.34,"metres":155.29,"actions":147,"pots":3,"tail":0,"sold":9500,"discardedAndLeft":1000}
+{"strategy":"留尾","reach":0.2,"served":9,"seconds":189.57,"metres":132.15,"actions":142,"pots":2,"tail":100,"sold":9500,"discardedAndLeft":0}
+{"strategy":"按款","reach":0.2,"served":9,"seconds":180.13,"metres":143.44,"actions":141,"pots":2,"tail":0,"sold":9500,"discardedAndLeft":0}
+{"strategy":"接龙","reach":0.35,"served":9,"seconds":202.62,"metres":145.32,"actions":147,"pots":3,"tail":0,"sold":9500,"discardedAndLeft":1000}
+{"strategy":"留尾","reach":0.35,"served":9,"seconds":186.21,"metres":122.67,"actions":142,"pots":2,"tail":100,"sold":9500,"discardedAndLeft":0}
+{"strategy":"按款","reach":0.35,"served":9,"seconds":173.87,"metres":133.8,"actions":141,"pots":2,"tail":0,"sold":9500,"discardedAndLeft":0}

@@ -1,0 +1,510 @@
+[
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [],
+    "served": 150,
+    "missed": 8,
+    "errors": 0,
+    "time": 961.9,
+    "net": 827.11,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 4,
+        "seconds": 480,
+        "tail": 13,
+        "other": 46,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [],
+    "served": 151,
+    "missed": 9,
+    "errors": 0,
+    "time": 984,
+    "net": 823.45,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 4,
+        "seconds": 480,
+        "tail": 15,
+        "other": 47,
+        "flex": 270
+      },
+      {
+        "id": 97,
+        "guest": "楼上会计",
+        "qty": 12,
+        "paid": 11,
+        "seconds": 450,
+        "tail": 49,
+        "other": 36,
+        "flex": 180
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [],
+    "served": 152,
+    "missed": 8,
+    "errors": 0,
+    "time": 1214.96,
+    "net": 835.33,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 4,
+        "seconds": 480,
+        "tail": 15,
+        "other": 48,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [],
+    "served": 153,
+    "missed": 8,
+    "errors": 0,
+    "time": 963.52,
+    "net": 840.15,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 4,
+        "seconds": 480,
+        "tail": 14,
+        "other": 49,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 153,
+    "missed": 6,
+    "errors": 0,
+    "time": 987.82,
+    "net": 834.85,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 6,
+        "seconds": 480,
+        "tail": 14,
+        "other": 47,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 153,
+    "missed": 9,
+    "errors": 0,
+    "time": 967.3,
+    "net": 832.42,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 4,
+        "seconds": 480,
+        "tail": 13,
+        "other": 49,
+        "flex": 270
+      },
+      {
+        "id": 97,
+        "guest": "楼上会计",
+        "qty": 12,
+        "paid": 11,
+        "seconds": 450,
+        "tail": 71,
+        "other": 38,
+        "flex": 180
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 154,
+    "missed": 7,
+    "errors": 0,
+    "time": 958.96,
+    "net": 845.78,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 5,
+        "seconds": 480,
+        "tail": 12,
+        "other": 49,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 156,
+    "missed": 6,
+    "errors": 0,
+    "time": 1212.54,
+    "net": 860.84,
+    "cancellations": [
+      {
+        "id": 98,
+        "guest": "跑团老秦",
+        "qty": 12,
+        "paid": 6,
+        "seconds": 480,
+        "tail": 16,
+        "other": 50,
+        "flex": 270
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 160,
+    "missed": 0,
+    "errors": 0,
+    "time": 1032.16,
+    "net": 872.97,
+    "cancellations": []
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 162,
+    "missed": 0,
+    "errors": 0,
+    "time": 1053.74,
+    "net": 880.48,
+    "cancellations": []
+  },
+  {
+    "day": 11,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 161,
+    "missed": 0,
+    "errors": 0,
+    "time": 985.92,
+    "net": 880.24,
+    "cancellations": []
+  },
+  {
+    "day": 11,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 162,
+    "missed": 0,
+    "errors": 0,
+    "time": 979.56,
+    "net": 893.76,
+    "cancellations": []
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [],
+    "served": 123,
+    "missed": 3,
+    "errors": 0,
+    "time": 761.86,
+    "net": 648.18,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [],
+    "served": 123,
+    "missed": 4,
+    "errors": 0,
+    "time": 801.08,
+    "net": 649.5,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [],
+    "served": 123,
+    "missed": 3,
+    "errors": 0,
+    "time": 757.48,
+    "net": 648.48,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [],
+    "served": 124,
+    "missed": 3,
+    "errors": 0,
+    "time": 812.72,
+    "net": 657.88,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 124,
+    "missed": 3,
+    "errors": 0,
+    "time": 788.68,
+    "net": 649.6,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 126,
+    "missed": 1,
+    "errors": 0,
+    "time": 803.74,
+    "net": 666.1,
+    "cancellations": []
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 124,
+    "missed": 3,
+    "errors": 0,
+    "time": 781.42,
+    "net": 650.3,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [
+      "装备料屏"
+    ],
+    "served": 127,
+    "missed": 0,
+    "errors": 0,
+    "time": 798.52,
+    "net": 673.4,
+    "cancellations": []
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": false,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 124,
+    "missed": 3,
+    "errors": 0,
+    "time": 788.68,
+    "net": 649.6,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": false,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 126,
+    "missed": 1,
+    "errors": 0,
+    "time": 803.74,
+    "net": 666.1,
+    "cancellations": []
+  },
+  {
+    "day": 13,
+    "prepare": false,
+    "alternate": true,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 124,
+    "missed": 3,
+    "errors": 0,
+    "time": 781.42,
+    "net": 650.3,
+    "cancellations": [
+      {
+        "id": 131,
+        "guest": "街口药房",
+        "qty": 3,
+        "paid": 0,
+        "seconds": 187,
+        "other": 16
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "prepare": true,
+    "alternate": true,
+    "equipment": [
+      "装备料屏",
+      "错峰取餐"
+    ],
+    "served": 127,
+    "missed": 0,
+    "errors": 0,
+    "time": 798.52,
+    "net": 673.4,
+    "cancellations": []
+  }
+]

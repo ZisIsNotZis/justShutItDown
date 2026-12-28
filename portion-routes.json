@@ -1,0 +1,134 @@
+[
+  {
+    "reach": 0,
+    "fruitRoute": "counter",
+    "portion": false,
+    "seconds": 686.4674859320492,
+    "walked": 451.1118056640863,
+    "actions": 420,
+    "prepMetres": 149.73621644288852,
+    "staffMetres": 749.4134323439176,
+    "net": 502.95
+  },
+  {
+    "reach": 0,
+    "fruitRoute": "counter",
+    "portion": true,
+    "seconds": 792.0937258734311,
+    "walked": 427.7886234117649,
+    "actions": 385,
+    "prepMetres": 293.0137561338794,
+    "staffMetres": 777.6353181022614,
+    "net": 502.95
+  },
+  {
+    "reach": 0,
+    "fruitRoute": "tray",
+    "portion": false,
+    "seconds": 684.8912204114308,
+    "walked": 441.2099265875625,
+    "actions": 420,
+    "prepMetres": 173.74858052675867,
+    "staffMetres": 746.8345582162303,
+    "net": 502.95
+  },
+  {
+    "reach": 0,
+    "fruitRoute": "tray",
+    "portion": true,
+    "seconds": 792.7791778882038,
+    "walked": 428.3583303760139,
+    "actions": 385,
+    "prepMetres": 282.38135922816343,
+    "staffMetres": 778.1477185243687,
+    "net": 502.95
+  },
+  {
+    "reach": 0.2,
+    "fruitRoute": "counter",
+    "portion": false,
+    "seconds": 676.7745253653818,
+    "walked": 395.06987272855827,
+    "actions": 424,
+    "prepMetres": 145.11422041726667,
+    "staffMetres": 743.315064925633,
+    "net": 502.95
+  },
+  {
+    "reach": 0.2,
+    "fruitRoute": "counter",
+    "portion": true,
+    "seconds": 780.2518780929558,
+    "walked": 377.08132908228583,
+    "actions": 385,
+    "prepMetres": 290.95229467058806,
+    "staffMetres": 779.0730476076212,
+    "net": 502.95
+  },
+  {
+    "reach": 0.2,
+    "fruitRoute": "tray",
+    "portion": false,
+    "seconds": 679.5864236161036,
+    "walked": 387.83058757183215,
+    "actions": 420,
+    "prepMetres": 173.09819327976774,
+    "staffMetres": 750.5951621133846,
+    "net": 502.95
+  },
+  {
+    "reach": 0.2,
+    "fruitRoute": "tray",
+    "portion": true,
+    "seconds": 779.2280305215546,
+    "walked": 376.8007997146549,
+    "actions": 385,
+    "prepMetres": 268.5359922889377,
+    "staffMetres": 780.2871350405416,
+    "net": 502.95
+  },
+  {
+    "reach": 0.38,
+    "fruitRoute": "counter",
+    "portion": false,
+    "seconds": 683.3841510217821,
+    "walked": 349.00124681760013,
+    "actions": 423,
+    "prepMetres": 144.29431195892477,
+    "staffMetres": 756.0515599146058,
+    "net": 502.95
+  },
+  {
+    "reach": 0.38,
+    "fruitRoute": "counter",
+    "portion": true,
+    "seconds": 772.2096898654274,
+    "walked": 343.79325414670313,
+    "actions": 385,
+    "prepMetres": 288.6242965615624,
+    "staffMetres": 777.2862657839091,
+    "net": 502.95
+  },
+  {
+    "reach": 0.38,
+    "fruitRoute": "tray",
+    "portion": false,
+    "seconds": 680.9159663814617,
+    "walked": 342.312205432621,
+    "actions": 419,
+    "prepMetres": 172.8931584584321,
+    "staffMetres": 753.1071213268588,
+    "net": 502.95
+  },
+  {
+    "reach": 0.38,
+    "fruitRoute": "tray",
+    "portion": true,
+    "seconds": 772.1696873230665,
+    "walked": 343.24460645946573,
+    "actions": 385,
+    "prepMetres": 266.87505245990957,
+    "staffMetres": 779.7751567989202,
+    "net": 502.95
+  }
+]

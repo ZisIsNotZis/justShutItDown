@@ -1,0 +1,77 @@
+node load-crew-sync.mjs
+{ ticks: 20629, seconds: 1031.45, served: 100 }
+{
+  seat: 0,
+  legacy: {
+    frames: 20629,
+    edits: 0,
+    decodeMs: 297,
+    bytes: 47294696,
+    full: 101,
+    p99: 6781,
+    max: 29694,
+    encodeMs: 2262
+  },
+  compact: {
+    frames: 20629,
+    edits: 0,
+    decodeMs: 173,
+    bytes: 9617545,
+    full: 1,
+    p99: 3156,
+    max: 26862,
+    encodeMs: 2080
+  },
+  spans: {
+    frames: 20629,
+    edits: 1662,
+    decodeMs: 173,
+    bytes: 8399978,
+    full: 1,
+    p99: 985,
+    max: 26862,
+    encodeMs: 2012
+  }
+}
+{
+  seat: 1,
+  legacy: {
+    frames: 17042,
+    edits: 0,
+    decodeMs: 231,
+    bytes: 39885960,
+    full: 102,
+    p99: 7315,
+    max: 29694,
+    encodeMs: 1827
+  },
+  compact: {
+    frames: 17042,
+    edits: 0,
+    decodeMs: 127,
+    bytes: 8281589,
+    full: 2,
+    p99: 3609,
+    max: 26952,
+    encodeMs: 1701
+  },
+  spans: {
+    frames: 17042,
+    edits: 1502,
+    decodeMs: 141,
+    bytes: 7103798,
+    full: 2,
+    p99: 1019,
+    max: 26952,
+    encodeMs: 1670
+  }
+}
+
+node load-coop.mjs
+{
+  frames: 44104,
+  full: 3215605112,
+  delta: 16591336,
+  served: 100,
+  time: 1116.5499999995322
+}

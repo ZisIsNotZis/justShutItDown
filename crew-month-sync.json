@@ -1,0 +1,309 @@
+{
+  "samples": 1882,
+  "rolls": 60,
+  "full": 3,
+  "saved": 4930100,
+  "peak": 137468,
+  "days": [
+    {
+      "day": 7,
+      "served": 123,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 69027
+    },
+    {
+      "day": 8,
+      "served": 88,
+      "missed": 3,
+      "errors": 0,
+      "order": 30,
+      "left": 0,
+      "returned": 0,
+      "net": 54295
+    },
+    {
+      "day": 9,
+      "served": 132,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 75006
+    },
+    {
+      "day": 10,
+      "served": 144,
+      "missed": 13,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 81824
+    },
+    {
+      "day": 11,
+      "served": 126,
+      "missed": 3,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 70802
+    },
+    {
+      "day": 12,
+      "served": 125,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 70968
+    },
+    {
+      "day": 13,
+      "served": 137,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 78547
+    },
+    {
+      "day": 14,
+      "served": 127,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 73674
+    },
+    {
+      "day": 15,
+      "served": 129,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 75313
+    },
+    {
+      "day": 16,
+      "served": 128,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 72399
+    },
+    {
+      "day": 17,
+      "served": 131,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 73429
+    },
+    {
+      "day": 18,
+      "served": 124,
+      "missed": 2,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 68717
+    },
+    {
+      "day": 19,
+      "served": 122,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 69366
+    },
+    {
+      "day": 20,
+      "served": 135,
+      "missed": 1,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 75960
+    },
+    {
+      "day": 21,
+      "served": 90,
+      "missed": 4,
+      "errors": 0,
+      "order": 30,
+      "left": 0,
+      "returned": 0,
+      "net": 51977
+    },
+    {
+      "day": 22,
+      "served": 66,
+      "missed": 6,
+      "errors": 0,
+      "order": 5,
+      "left": 0,
+      "returned": 0,
+      "net": 41962
+    },
+    {
+      "day": 23,
+      "served": 84,
+      "missed": 3,
+      "errors": 0,
+      "order": 30,
+      "left": 0,
+      "returned": 0,
+      "net": 51615
+    },
+    {
+      "day": 24,
+      "served": 133,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 74994
+    },
+    {
+      "day": 25,
+      "served": 125,
+      "missed": 2,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 67498
+    },
+    {
+      "day": 26,
+      "served": 138,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 79745
+    },
+    {
+      "day": 27,
+      "served": 131,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 73602
+    },
+    {
+      "day": 28,
+      "served": 127,
+      "missed": 3,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 71737
+    },
+    {
+      "day": 29,
+      "served": 137,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 78155
+    },
+    {
+      "day": 30,
+      "served": 134,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 76438
+    },
+    {
+      "day": 31,
+      "served": 125,
+      "missed": 2,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 70507
+    },
+    {
+      "day": 32,
+      "served": 127,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 70519
+    },
+    {
+      "day": 33,
+      "served": 131,
+      "missed": 1,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 73557
+    },
+    {
+      "day": 34,
+      "served": 130,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 72219
+    },
+    {
+      "day": 35,
+      "served": 137,
+      "missed": 0,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 80663
+    },
+    {
+      "day": 36,
+      "served": 126,
+      "missed": 2,
+      "errors": 0,
+      "order": 100,
+      "left": 0,
+      "returned": 0,
+      "net": 71264
+    }
+  ]
+}

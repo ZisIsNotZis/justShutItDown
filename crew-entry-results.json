@@ -1,0 +1,46 @@
+[
+  {
+    "name": "fresh",
+    "plain": 3990,
+    "packed": 1673
+  },
+  {
+    "name": "hundred",
+    "plain": 27320,
+    "packed": 4697
+  },
+  {
+    "name": "day7",
+    "plain": 37310,
+    "packed": 7374
+  },
+  {
+    "name": "day14",
+    "plain": 72504,
+    "packed": 12218
+  },
+  {
+    "name": "day21",
+    "plain": 108033,
+    "packed": 15958
+  },
+  {
+    "name": "day28",
+    "plain": 143791,
+    "packed": 19273
+  },
+  {
+    "name": "day36",
+    "plain": 163230,
+    "packed": 21201,
+    "browser": {
+      "joins": 1,
+      "advertised": 163243,
+      "disabledAtBase": true,
+      "compressed": true,
+      "days": 30,
+      "caughtUp": 3.6378435069999853,
+      "elapsed": 3647
+    }
+  }
+]

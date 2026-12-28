@@ -1,0 +1,230 @@
+[
+  {
+    "day": 10,
+    "stagger": false,
+    "served": 152,
+    "missed": 7,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 89228,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 156
+      },
+      {
+        "guest": "楼上会计",
+        "qty": 12,
+        "left": 0,
+        "pickup": 90,
+        "wait": 284
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 7,
+        "pickup": 120,
+        "wait": 330
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "stagger": true,
+    "served": 157,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 89677,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 156
+      },
+      {
+        "guest": "楼上会计",
+        "qty": 12,
+        "left": 0,
+        "pickup": 180,
+        "wait": 205
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 0,
+        "pickup": 300,
+        "wait": 265
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "stagger": false,
+    "served": 148,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 83384,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 4,
+        "left": 0,
+        "pickup": 60,
+        "wait": 3
+      },
+      {
+        "guest": "楼上会计",
+        "qty": 12,
+        "left": 0,
+        "pickup": 90,
+        "wait": 147
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 0,
+        "pickup": 120,
+        "wait": 305
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "stagger": true,
+    "served": 148,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 83742,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 4,
+        "left": 0,
+        "pickup": 60,
+        "wait": 3
+      },
+      {
+        "guest": "楼上会计",
+        "qty": 12,
+        "left": 0,
+        "pickup": 180,
+        "wait": 42
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 0,
+        "pickup": 300,
+        "wait": 106
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "stagger": false,
+    "served": 146,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 83963,
+    "groups": [
+      {
+        "guest": "一中小周",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 177
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 0,
+        "pickup": 90,
+        "wait": 291
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "stagger": true,
+    "served": 147,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 85061,
+    "groups": [
+      {
+        "guest": "一中小周",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 177
+      },
+      {
+        "guest": "跑团老秦",
+        "qty": 12,
+        "left": 0,
+        "pickup": 180,
+        "wait": 226
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "stagger": false,
+    "served": 143,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 84025,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 119
+      },
+      {
+        "guest": "一中小周",
+        "qty": 12,
+        "left": 0,
+        "pickup": 90,
+        "wait": 322
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "stagger": true,
+    "served": 144,
+    "missed": 0,
+    "errors": 0,
+    "officeLeft": 0,
+    "net": 84996,
+    "groups": [
+      {
+        "guest": "小区保安",
+        "qty": 12,
+        "left": 0,
+        "pickup": 60,
+        "wait": 119
+      },
+      {
+        "guest": "一中小周",
+        "qty": 12,
+        "left": 0,
+        "pickup": 180,
+        "wait": 251
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "seat": 0,
+    "paced": false,
+    "frames": 22326,
+    "skipped": 0,
+    "bytes": 8490461,
+    "p99": 96,
+    "action99": 101,
+    "age99": 100,
+    "peak": 909,
+    "gap": 165,
+    "served": 100
+  },
+  {
+    "seat": 0,
+    "paced": true,
+    "frames": 22292,
+    "skipped": 34,
+    "bytes": 8755843,
+    "p99": 96,
+    "action99": 101,
+    "age99": 100,
+    "peak": 909,
+    "gap": 170,
+    "served": 100
+  },
+  {
+    "seat": 1,
+    "paced": false,
+    "frames": 22326,
+    "skipped": 0,
+    "bytes": 8506278,
+    "p99": 5888,
+    "action99": 5963,
+    "age99": 5900,
+    "peak": 6712,
+    "gap": 693,
+    "served": 100
+  },
+  {
+    "seat": 1,
+    "paced": true,
+    "frames": 20625,
+    "skipped": 1701,
+    "bytes": 8017454,
+    "p99": 533,
+    "action99": 755,
+    "age99": 700,
+    "peak": 4588,
+    "gap": 696,
+    "served": 100
+  }
+]

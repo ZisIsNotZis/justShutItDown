@@ -1,0 +1,93 @@
+import { openShop } from './browser-fixture.mjs'
+import { chromium } from 'playwright'
+import assert from 'node:assert/strict'
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME,
+  args: ['--enable-unsafe-swiftshader'],
+})
+try {
+  const { p, errors } = await openShop(browser)
+  const sink = await p.evaluate(() => {
+    point(-0.525, 1.678, -0.135)
+    unpackBoiler()
+    click()
+    receiveOpening()
+    onmousedown({ button: 2 })
+    point(-3.53, 1.044, 0.32)
+    step(0.18)
+    return read()
+  })
+  console.log(sink.prep, sink.hands)
+  assert.ok(sink.prep.sink?.remaining > 0)
+  assert.equal(sink.hands[1], null)
+  await p.screenshot({ path: 'drag-wash.jpg', quality: 92 })
+  const clean = await p.evaluate(() => {
+    step(1.7)
+    onmouseup()
+    return read()
+  })
+  assert.equal(clean.prep.sink.remaining, 0)
+  const board = await p.evaluate(() => {
+    onmousedown({ button: 0 })
+    point(-3, 1.1)
+    step(0.55)
+    return read()
+  })
+  console.log(board.prep, board.hands)
+  assert.ok(board.prep.board.cuts > 0)
+  await p.screenshot({ path: 'drag-cut.jpg', quality: 92 })
+  const end = await p.evaluate(() => {
+    step(2)
+    onmouseup()
+    return read()
+  })
+  assert.equal(end.melon, 5)
+  assert.equal(end.prep.rinds, 1)
+  assert.equal(end.supply.stock, 1)
+  const held = await p.evaluate(() => {
+    point(-4.03, 1.06, 0.37)
+    click()
+    point(-3.53, 1.044, 0.32)
+    step(0.3)
+    return read()
+  })
+  assert.equal(held.hands[0].tool, '整瓜')
+  assert.equal(held.prep.sink, null)
+  // On a fresh save, drag a second melon into a busy sink and onto a busy board.
+  const other = await openShop(browser)
+  const busy = await other.p.evaluate(() => {
+    receiveOpening()
+    onmousedown({ button: 0 })
+    point(-3.53, 1.044, 0.32)
+    onmouseup()
+    point(-4.03, 1.06, 0.37)
+    onmousedown({ button: 2 })
+    point(-3.53, 1.044, 0.32)
+    step(1.7)
+    const full = read()
+    onmousedown({ button: 0 })
+    step(0.1)
+    const emptied = read()
+    onmouseup()
+    point(-3, 1.1)
+    click()
+    point(-3.53, 1.044, 0.32)
+    click(2)
+    step(1.7)
+    onmousedown({ button: 2 })
+    point(-3, 1.1)
+    step(0.6)
+    onmouseup()
+    return [full, emptied, read()]
+  })
+  assert.equal(busy[0].hands[1].washed, false)
+  assert.equal(busy[0].prep.sink.remaining, 0)
+  assert.equal(busy[1].hands[0].washed, true)
+  assert.equal(busy[1].hands[1].washed, false)
+  assert.equal(busy[1].prep.sink, null)
+  assert.equal(busy[2].hands[1].washed, true)
+  assert.equal(busy[2].prep.board.cuts, 0)
+  assert.deepEqual([...errors, ...other.errors], [])
+} finally {
+  await browser.close()
+}

@@ -1,0 +1,77 @@
+import { chromium } from 'playwright'
+import assert from 'node:assert/strict'
+import { openShop } from './browser-fixture.mjs'
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME,
+  args: ['--enable-unsafe-swiftshader'],
+})
+try {
+  const { p, errors } = await openShop(browser)
+  await p.evaluate(() => {
+    point(-0.525, 1.678, -0.135)
+    click()
+    step(0.13)
+  })
+  await p.screenshot({ path: 'carton-peel.jpg', quality: 94 })
+  const heating = await p.evaluate(() => {
+    click()
+    click()
+    point(1.62, 1.18, 0.23)
+    onmousemove({ movementX: Math.PI / 0.002, movementY: 0 })
+    step(0.15)
+    click()
+    return read()
+  })
+  assert.equal(heating.cartons.珍珠锅, 1)
+  assert.equal(heating.boiler.on, true)
+  await p.evaluate(() => step(0.28))
+  await p.screenshot({ path: 'unpack-pot.jpg', quality: 92 })
+  const flat = await p.evaluate(() => {
+    click()
+    step(1)
+    onmousemove({ movementX: -Math.PI / 0.002, movementY: 0 })
+    step(0.1)
+    point(1.62, 0.2, 3.08 - 2.807)
+    onmousemove({ movementX: Math.PI / 0.002, movementY: 0 })
+    step(0.1)
+    click()
+    if (read().hands[0]?.tool !== '纸板捆')
+      throw Error(document.querySelector('#tips').innerText)
+    onmousemove({ movementX: -Math.PI / 0.002, movementY: 0 })
+    step(0.1)
+    point(-0.525, 0.35, 0.573)
+    return read()
+  })
+  assert.equal(flat.cartons.珍珠锅, undefined)
+  assert.equal(flat.kitchen.pot.stage, 'empty')
+  assert.ok(flat.boiler.litres >= 1)
+  await p.screenshot({ path: 'unpack-flat.jpg', quality: 92 })
+  const delivered = await p.evaluate(() => {
+    click(2)
+    if (read().hands[1]?.tool !== '纸板捆')
+      throw Error(document.querySelector('#tips').innerText)
+    point(-3.82, 1.02, 3.08 - 2.98)
+    onmousemove({ movementX: Math.PI / 0.002, movementY: 0 })
+    step(0.1)
+    click(2)
+    return read()
+  })
+  assert.equal(delivered.ledger.flows.纸板回收, 20)
+  assert.deepEqual(delivered.clean.hands, [true, true])
+  assert.equal(delivered.hands[1], null)
+  const washed = await p.evaluate(() => {
+    click()
+    onmousemove({ movementX: -Math.PI / 0.002, movementY: 0 })
+    step(0.1)
+    point(2.94, 1.05, 0.25)
+    click()
+    click(2)
+    return read()
+  })
+  assert.equal(washed.ledger.flows.纸板回收, 40)
+  assert.deepEqual(washed.clean.hands, [false, false])
+  assert.deepEqual(washed.hands, [null, null])
+  assert.deepEqual(errors, [])
+} finally {
+  await browser.close()
+}
