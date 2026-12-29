@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="一口瓜田">
+<rect width="96" height="96" rx="21" fill="#143c37"/>
+<path stroke="#ffda81" stroke-width="7" fill="none" stroke-linecap="round" d="M51 42l9-27 12-4"/>
+<path d="M21 33h54l-6 45q-1 6-7 6H34q-6 0-7-6Z" fill="#fff5d9"/>
+<path d="M27 42q10-5 21 0t21 0l-4 29H31Z" fill="#ed5440"/>
+<path stroke="#143c37" stroke-linecap="round" stroke-width="5" d="M39 53v3m18 0v3m-9 6v1"/>
+<path stroke="#ffc955" stroke-width="8" stroke-linecap="round" d="M19 30h58"/>
+</svg>
