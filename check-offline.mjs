@@ -1,5 +1,5 @@
-import { fresh, act } from './shop.js'
-import { unpackSave } from './saves.js'
+import { fresh, act } from './src/shop.js'
+import { unpackSave } from './src/saves.js'
 import { chromium } from 'playwright'
 import assert from 'node:assert/strict'
 import { unzipSync } from 'three/addons/libs/fflate.module.js'

@@ -1,18 +1,19 @@
 {
   "name": "justshutitdown",
   "version": "0.0.393",
-  "description": "",
-  "main": "index.js",
+  "description": "你还是关店吧 · 第一人称三维茶饮店模拟",
+  "private": true,
   "scripts": {
     "test": "node --test",
-    "verify": "node verify-shop.mjs",
+    "verify": "node scripts/verify-shop.mjs",
     "dev": "vite",
-    "build": "node build-shop.mjs",
-    "routes": "node routes.mjs",
+    "build": "node scripts/build-shop.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "routes": "node tools/routes.mjs",
     "coop": "npm run build && node serve.mjs",
     "coop:lan": "npm run build && node serve.mjs --lan",
-    "check:coop": "npm run build && node check-coop.mjs",
-    "load:coop": "node load-coop.mjs"
+    "check:coop": "npm run build && node tests/browser/check-coop.mjs",
+    "load:coop": "node tools/sim/load-coop.mjs"
   },
   "keywords": [],
   "type": "module",
