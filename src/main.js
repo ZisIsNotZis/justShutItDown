@@ -376,10 +376,14 @@ freeLook.onchange = () => {
 showAimHelp()
 let unlocked = false
 let drag = null
+let lockAttempt = 0
+let lockWatchdog
 let arrowAge = 0
 const keyboardHands = [false, false]
 function lockFailed() {
-  if (graphicsState !== 'ready' || running || document.pointerLockElement) return
+  clearTimeout(lockWatchdog)
+  lockWatchdog = undefined
+  if (graphicsState !== 'ready' || running || freeLook.checked || document.pointerLockElement) return
   entryError('鼠标没锁住。勾选「免锁鼠标」再进店，方向键或中键拖动瞄准。也可允许锁定后重试。')
   freeLook.focus({ preventScroll: true })
 }
@@ -2571,6 +2575,9 @@ function enterShop() {
   // A retry is a new request. Do not leave the previous rejection visible
   // while the browser asks for permission or completes the lock.
   document.querySelector('#entryError').hidden = true
+  clearTimeout(lockWatchdog)
+  lockWatchdog = undefined
+  const attempt = ++lockAttempt
   audio ??= new AudioContext()
   if (freeLook.checked) {
     unlocked = true
@@ -2578,9 +2585,21 @@ function enterShop() {
     return
   }
   try {
-    r.domElement.requestPointerLock()?.catch(lockFailed)
+    const request = r.domElement.requestPointerLock()
+    if (request && typeof request.then === 'function') {
+      request.catch(() => {
+        if (attempt === lockAttempt) lockFailed()
+      })
+    }
+    // Either API shape can remain unresolved while a browser prompt is
+    // unanswered. Show actionable guidance without calling it a failure.
+    lockWatchdog = setTimeout(() => {
+      lockWatchdog = undefined
+      if (attempt !== lockAttempt || graphicsState !== 'ready' || running || freeLook.checked || document.pointerLockElement) return
+      entryError('浏览器仍未确认鼠标锁定。若授权窗口还开着，请先处理它；也可勾选「免锁鼠标」再进店。')
+    }, 5000)
   } catch {
-    lockFailed()
+    if (attempt === lockAttempt) lockFailed()
   }
 }
 document.querySelector('#start').onclick = enterShop
@@ -2862,6 +2881,15 @@ window.addEventListener('blur', () => {
   if (unlocked) interruptShift()
 })
 document.onpointerlockchange = () => {
+  clearTimeout(lockWatchdog)
+  lockWatchdog = undefined
+  // A request cannot be cancelled while the browser is showing permission
+  // UI. Respect a free-look choice made before that request completed.
+  if (freeLook.checked && document.pointerLockElement === r.domElement) {
+    unlocked = true
+    document.exitPointerLock()
+    return
+  }
   if (unlocked && !document.pointerLockElement) return
   unlocked = false
   if (graphicsState !== 'ready' || document.hidden) return interruptShift()

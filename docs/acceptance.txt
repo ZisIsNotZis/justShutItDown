@@ -341,3 +341,7 @@ ZIP 校验通过，四个成员逐字节对照实际构建、体验档与随包�
 
 试玩包交付复核 · npm run build 现自动生成完整 ZIP
 与 2a7a243 试玩包解压逐字节比对，单机、主机、说明、体验档完全一致，独立 ZIP CRC 校验通过。保留原体验档的客流种子 3556296570。node --test joint.test.js 通过 3 项。node check-offline.mjs 默认从 ZIP 读入单机与体验档，核对成员清单和内容，离线试做、重练、回店与撤销通过。--joint-save 仅在需要另测工作目录中的外部档时使用。
+
+公开试玩交付 v0.0.393 · https://github.com/ZisIsNotZis/justShutItDown/releases/tag/v0.0.393
+main 与标签均核到 861147b4a97d1c6fa574010734fe8b6de8c25568。独立快照 npm ci、2386 项测试、构建通过。GitHub Actions 52258523384 成功，含离线包与存档回放，checkout/setup-node v4 有运行时迁移警告。
+匿名 HTTPS 下载 justShutItDown-0.0.393.zip 与 SHA256SUMS，核对本地原件及 SHA-256 9eb97a50e5a39dad474c2ff32d10fd446dc5b45ada60a3e6555a04435e8f6e58。解压到中文目录，check-guide --first-only 经 file URL 验证新店拆箱、首杯、收班和第二天。下载主机通过 check-host，下载归档通过 check-offline。均为本机脚本，未替代真人和跨机验收。
